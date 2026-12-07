@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/watch",
+      "destination": "/"
+    }
+  ]
+}
